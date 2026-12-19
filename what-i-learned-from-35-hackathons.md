@@ -4,7 +4,7 @@ date: 2020-08-02T00:00:00.000Z
 tags: ["learning", "career", "hackathons"]
 description: "What I learned from 35 hackathons, why you should participate at hackathons, how to gain experience without a full-time job."
 ---
-> Update: Now count is at 60 Hackathons
+> Update: Now count is at 61 Hackathons
 
 ## What is a Hackathon
 
